@@ -1,4 +1,4 @@
-const CACHE_NAME = "organic-quest-v4";
+const CACHE_NAME = "organic-quest-v5";
 const APP_SHELL = [
   "./",
   "./index.html",
