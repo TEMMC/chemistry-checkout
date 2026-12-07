@@ -31,7 +31,7 @@ Open `index.html` in a modern browser. No build step is required.
 
 ## Syllabus and accuracy note
 
-This is an independent revision aid, not an official ZIMSEC publication. The question bank contains 167 practice questions across nine topics, including 18-question packs added on 16 and 23 November 2026. It is an independent revision resource, not a claim of complete syllabus coverage. Check all examinable scope, reagent conditions, observations, and mechanisms against the current ZIMSEC A-Level Chemistry syllabus, data booklet, and teacher guidance.
+This is an independent revision aid, not an official ZIMSEC publication. The question bank contains 186 practice questions across nine topics, including 18-question packs added on 16 and 23 November and 7 December 2026. It is an independent revision resource, not a claim of complete syllabus coverage. Check all examinable scope, reagent conditions, observations, and mechanisms against the current ZIMSEC A-Level Chemistry syllabus, data booklet, and teacher guidance.
 
 ## Privacy
 
